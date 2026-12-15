@@ -100,19 +100,6 @@
             "liveDemo": "https://wena8.github.io/Basic-Calculator",
             "sourceCode": "https://github.com/wena8/Basic-Calculator",
             "link": "https://wena8.github.io/Basic-Calculator"
-        },
-        {
-            "title": "Basic Calculator",
-            "description": "A browser-based calculator built using HTML, CSS, and JavaScript. It performs addition, subtraction, multiplication, and division, supports decimal calculations, and handles division-by-zero errors.",
-            "image": "images/project3.jpg",
-            "technologies": [
-                "HTML",
-                "CSS",
-                "JavaScript"
-            ],
-            "liveDemo": "https://wena8.github.io/Basic-Calculator",
-            "sourceCode": "https://github.com/wena8/Basic-Calculator",
-            "link": "https://wena8.github.io/Basic-Calculator"
         }
     ]
 }
