@@ -100,6 +100,19 @@
             "liveDemo": "https://wena8.github.io/Basic-Calculator",
             "sourceCode": "https://github.com/wena8/Basic-Calculator",
             "link": "https://wena8.github.io/Basic-Calculator"
+        },
+        {
+          "title": "Task Tracker",
+          "description": "A simple web application for organizing tasks and managing daily activities.",
+          "image": "images/dummy.png",
+          "technologies": [
+                "HTML",
+                "CSS",
+                "JavaScript"
+          ],
+            "liveDemo": "https://wena8.github.io/Cubillas_Rowena_Portfolio/",
+            "sourceCode": "https://github.com/wena8/Cubillas_Rowena_Portfolio",
+            "link": "https://github.com/wena8/Cubillas_Rowena_Portfolio"
         }
     ]
 }
